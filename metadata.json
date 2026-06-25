@@ -1,0 +1,6 @@
+{
+  "name": "Devil's Advocate",
+  "description": "Elite consultant AI that exposes flaws, risks, and blind spots in your ideas, business models, and theories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
